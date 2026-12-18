@@ -4,6 +4,8 @@ Guitar drills in the browser that listen through your mic and mark every note.
 
 I kept practicing triads and scale positions with no way to tell if I was hitting the right notes or just moving my fingers. This page names a drill, listens while you play it, and marks each note right or wrong as it hears it.
 
+![A G# diminished triad drill on the G B e strings, two notes played and the third highlighted on the fretboard](docs/drill.png)
+
 ## How it works
 
 You pick a drill, say minor triads on the G B e strings, and press the mic button. The fretboard shows the next note. You play it, the page hears the pitch, and the step turns green or counts a miss and waits. When the drill ends it saves how many steps were clean and how long it took, and Up next suggests the variants you keep getting wrong.
